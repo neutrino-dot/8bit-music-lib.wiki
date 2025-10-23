@@ -1,4 +1,4 @@
-# 8bit-music-lib Wiki
+# 8bit-music-lib wiki へようこそ!
 
 Pythonで8bit風のチップチューン音楽を再生するライブラリです。
 
